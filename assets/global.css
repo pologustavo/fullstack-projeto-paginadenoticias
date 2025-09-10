@@ -41,6 +41,7 @@ a {
 
 a:hover {
     color: var(--brand-color-light);
+    transition: 1s;
 }
 
 h1 , h2 , h3 {
@@ -54,6 +55,11 @@ img {
 main {
     margin-top: 40px;
     gap: 60px;
+    grid-template-columns: 1fr 33%;
+    grid-template-areas: 
+    "featured featured"
+    "weekly weekly"
+    "ia aside";
 }
 
 .grid {
@@ -70,7 +76,7 @@ main {
     background-color: var(--brand-color-dark);
     padding: 4px 8px;
     border-radius: 6px;
-    font: 500 10px/1.2 var(--font-family);
+    font: 600 10px/1.2 var(--font-family);
     text-transform: uppercase;
     letter-spacing: 0.04em;
     color: var(--text-color-primary);

@@ -29,6 +29,7 @@ overflow:visible;
 
 
 #featured {
+    grid-area: featured;
     img {
     height: 100%;
     object-fit: cover;
@@ -69,6 +70,7 @@ figcaption {
 }
 
 #weekly {
+    grid-area: weekly;
     &>div {
 grid-template-columns:repeat(4, 292px);
  }
@@ -89,8 +91,38 @@ grid-template-columns:repeat(4, 292px);
 
     p {
         margin-top: 8px;
-        font-weight: 800;
+        font-weight: 650;
     }
 
     }
+}
+
+#ia {
+    align-items: start;
+    grid-area: ia;
+    img {
+        width: 198px;
+    }
+
+    h3 {
+        margin-block: 8px 4px;
+        font: var(--h2);
+    }
+}
+
+aside {
+    grid-area: aside;
+}
+
+#more {
+    margin-bottom: 262px;
+    grid-area: more;
+h3 {
+margin-top: 8px;
+}
+img {
+    width: 110px;
+    object-fit: cover;
+    aspect-ratio: 1/1;
+}
 }
