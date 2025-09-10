@@ -1,3 +1,33 @@
+section header {
+
+    border-top: 1px solid var(--stroke-color);
+    padding-block: 12px 24px;
+    font: var(--text-span);
+
+a {
+align-items: center;
+justify-self: end;
+gap: 8px;
+
+span {
+background-image: url(../assets/icons/Vector.svg);
+background-size: cover;
+width: 12px;
+height: 12px;
+overflow:visible;
+}
+
+&:hover span {
+
+    background-image: url(../assets/icons/ArrowRight-hover.svg);
+    width: 14px;
+    height: 14px;
+}
+}
+
+}
+
+
 #featured {
     img {
     height: 100%;
@@ -36,4 +66,31 @@ figcaption {
 
 }
 }
+}
+
+#weekly {
+    &>div {
+grid-template-columns:repeat(4, 292px);
+ }
+
+    img {
+    height: 160px;
+    }
+
+    figure {
+        position: relative;
+
+        .content-tag {
+        position: absolute;
+        top: 8px;
+        left: 8px;
+
+    }
+
+    p {
+        margin-top: 8px;
+        font-weight: 800;
+    }
+
+    }
 }

@@ -51,6 +51,11 @@ img {
     max-width: 100%;
 }
 
+main {
+    margin-top: 40px;
+    gap: 60px;
+}
+
 .grid {
     display: grid;
 }
